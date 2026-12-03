@@ -34,8 +34,8 @@ jobs:
 
       - name: Install pinned Exordos CLI
         env:
-          EXORDOS_RELEASE_URL: https://github.com/exordos/exordos/releases/download/3.2.10/exordos-linux
-          EXORDOS_RELEASE_SHA256: 31b3a509b0c30c4230ec0673c145167de164c6fac06f7cafac468dbf93c1651e
+          EXORDOS_RELEASE_URL: https://github.com/exordos/exordos/releases/download/3.3.13/exordos-linux
+          EXORDOS_RELEASE_SHA256: fda841cd10fdc7fc42053949195ab895dd1950c3eac6665a495cb1a3a72d7ca0
         run: |
           set -euo pipefail
 

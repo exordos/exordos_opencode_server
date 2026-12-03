@@ -28,8 +28,8 @@ OPENCODE_SHA256="531cff2441129c30f0edd5878af494108ad07f5feb46d7ee29a2a5b830a5765
 OPENCODE_ASSET="opencode-linux-x64-baseline.tar.gz"
 OPENCODE_URL="https://github.com/anomalyco/opencode/releases/download/v${OPENCODE_VERSION}/${OPENCODE_ASSET}"
 
-EXORDOS_VERSION="3.2.30"
-EXORDOS_SHA256="ba821dc2d70d140de61bd3d5bb487b8b755876b3aebb93a55dcdd00b9db6c4c0"
+EXORDOS_VERSION="3.3.13"
+EXORDOS_SHA256="fda841cd10fdc7fc42053949195ab895dd1950c3eac6665a495cb1a3a72d7ca0"
 EXORDOS_URL="https://github.com/exordos/exordos/releases/download/${EXORDOS_VERSION}/exordos-linux"
 
 PACKER_VERSION="1.9.2"
